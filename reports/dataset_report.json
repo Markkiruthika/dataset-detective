@@ -1,0 +1,146 @@
+{
+    "profile": {
+        "rows": 12,
+        "columns": 7,
+        "total_cells": 84,
+        "missing_cells": 2,
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 2472,
+        "column_names": [
+            "Order_ID",
+            "Customer",
+            "Product",
+            "Quantity",
+            "Unit_Price",
+            "Region",
+            "Rating"
+        ],
+        "data_types": {
+            "Order_ID": "int64",
+            "Customer": "object",
+            "Product": "object",
+            "Quantity": "float64",
+            "Unit_Price": "int64",
+            "Region": "object",
+            "Rating": "float64"
+        }
+    },
+    "missing_values": [
+        {
+            "column": "Quantity",
+            "missing_count": 1,
+            "missing_percentage": 8.33
+        },
+        {
+            "column": "Rating",
+            "missing_count": 1,
+            "missing_percentage": 8.33
+        }
+    ],
+    "duplicates": {
+        "duplicate_row_numbers": [],
+        "duplicate_row_count": 0,
+        "duplicate_columns": [
+            {
+                "column": "Customer",
+                "duplicated_values_count": 4
+            },
+            {
+                "column": "Product",
+                "duplicated_values_count": 10
+            },
+            {
+                "column": "Quantity",
+                "duplicated_values_count": 10
+            },
+            {
+                "column": "Unit_Price",
+                "duplicated_values_count": 10
+            },
+            {
+                "column": "Region",
+                "duplicated_values_count": 12
+            },
+            {
+                "column": "Rating",
+                "duplicated_values_count": 10
+            }
+        ]
+    },
+    "outliers": [
+        {
+            "column": "Unit_Price",
+            "outlier_count": 1,
+            "row_numbers": [
+                10
+            ],
+            "lower_bound": -37125.0,
+            "upper_bound": 65875.0
+        }
+    ],
+    "category_inconsistencies": [],
+    "statistics": {
+        "numeric_statistics": [
+            {
+                "count": 12.0,
+                "mean": 1006.5,
+                "std": 3.61,
+                "min": 1001.0,
+                "25%": 1003.75,
+                "50%": 1006.5,
+                "75%": 1009.25,
+                "max": 1012.0
+            },
+            {
+                "count": 11.0,
+                "mean": 1.55,
+                "std": 0.69,
+                "min": 1.0,
+                "25%": 1.0,
+                "50%": 1.0,
+                "75%": 2.0,
+                "max": 3.0
+            },
+            {
+                "count": 12.0,
+                "mean": 25958.33,
+                "std": 43790.93,
+                "min": 750.0,
+                "25%": 1500.0,
+                "50%": 7250.0,
+                "75%": 27250.0,
+                "max": 150000.0
+            },
+            {
+                "count": 11.0,
+                "mean": 4.36,
+                "std": 0.67,
+                "min": 3.0,
+                "25%": 4.0,
+                "50%": 4.0,
+                "75%": 5.0,
+                "max": 5.0
+            }
+        ],
+        "categorical_statistics": [
+            {
+                "column": "Customer",
+                "unique_values": 10,
+                "most_frequent": "Arun",
+                "most_frequent_count": 2
+            },
+            {
+                "column": "Product",
+                "unique_values": 7,
+                "most_frequent": "Headphones",
+                "most_frequent_count": 2
+            },
+            {
+                "column": "Region",
+                "unique_values": 4,
+                "most_frequent": "South",
+                "most_frequent_count": 4
+            }
+        ]
+    }
+}
